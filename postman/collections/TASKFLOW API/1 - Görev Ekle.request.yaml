@@ -1,0 +1,25 @@
+$kind: http-request
+url: "{{baseUrl}}/tasks"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "title": "API testlerini yaz",
+      "description": "Postman ile CRUD testleri",
+      "priority": "high",
+      "assignee": "musa",
+      "project": "Web Portal",
+      "dueDate": "2026-12-31"
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Durum kodu 201', () => pm.response.to.have.status(201));
+      const body = pm.response.json();
+      pm.test('Görev id içeriyor', () => pm.expect(body.data.id).to.be.a('number'));
+      pm.collectionVariables.set('taskId', body.data.id);
+    language: text/javascript
+order: 1000
