@@ -14,8 +14,8 @@ Görevlerin oluşturulması, listelenmesi, görüntülenmesi, güncellenmesi ve 
 
 1. Repoyu indirin:
    ```bash
-   git clone <REPO_URL>
-   cd <REPO_KLASORU>
+   git clone https://github.com/tahasrcm/taskflow-api.git
+   cd taskflow-api
    ```
 2. Bağımlılıkları kurun:
    ```bash
