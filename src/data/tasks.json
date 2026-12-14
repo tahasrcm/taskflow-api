@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Login sayfası API'si",
+    "description": "Kullanıcı giriş endpoint'inin geliştirilmesi",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "musa",
+    "project": "Web Portal",
+    "dueDate": "2026-12-20",
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Veritabanı şeması",
+    "description": "Proje tabloları için şema taslağının hazırlanması",
+    "status": "completed",
+    "priority": "medium",
+    "assignee": "ayse",
+    "project": "Web Portal",
+    "dueDate": "2026-12-05",
+    "createdAt": "2026-12-02T10:30:00.000Z",
+    "updatedAt": "2026-12-04T16:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Backend dokümantasyonu",
+    "description": "Endpoint listesinin README'ye eklenmesi",
+    "status": "todo",
+    "priority": "low",
+    "assignee": "ali",
+    "project": "Mobil Uygulama",
+    "dueDate": "2026-12-28",
+    "createdAt": "2026-12-03T08:15:00.000Z",
+    "updatedAt": "2026-12-03T08:15:00.000Z"
+  }
+]
