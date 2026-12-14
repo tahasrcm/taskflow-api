@@ -1,0 +1,5 @@
+$kind: collection
+description: "Görev Yönetim Sistemi CRUD testleri. İstekleri sırayla çalıştırın: Ekle → Listele → Detay → Güncelle → Sil."
+variables:
+  baseUrl: http://localhost:3000
+  taskId: "1"
